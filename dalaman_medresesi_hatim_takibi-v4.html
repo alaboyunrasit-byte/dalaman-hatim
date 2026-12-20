@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dalaman Medresesi Hatim Takibi</title>
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=wKqyIOyKFrG7PXgs2w9lSCDiIaeip5Ja91aGwXSC8mFhaUTWKQbFpDGZHlC-C9UpVKW2S_8TOqjy5r_ki1JfiPMtATrLJaWl9YQfn3ieRLk-2hmvQJ6ba-Fe_MvBenMwdslxSiMHlVi4PjQv0z3T5EpsboKPHFbZtKfanxxMP_sW9B4t1pEx4KIK2p6cmkGnMWUHHIBMJ1utjiRJJT65Y2VyQ-vo_A5Xoc0OhjafG-fmZFKFVttOj4wwGa9Gn6ocF3zZ1g5piuFGK8KnByxJR-oMJ_EjIpIVUH2MqCxtyKV0jcRDloi5R3JUHNvxhSnX0tWOjtM_XWjJAXorehjfzgClrah6GsgnRdCM6O-o10w" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBeU0yTm1OalkzWkRjNU5tSXpaR016TURBd05qWXpNVFZtT0dZMk1URTBOREF4TnpVek56azBNVFF6WVRWaU5USVNDeElIRUtpVDVQeTFDUmdCJmZpbGVuYW1lPWRhbGFtYW5fbWVkcmVzZXNpX2hhdGltX3Rha2liaS12NC5odG1sJm9waT0xMDMxMzUwNTA"/><style>
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #faf7f0; color: #1f2937; }
+    header { background: linear-gradient(135deg, #0d4a34, #146648); color: #fff; padding: 20px 16px; text-align: center; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.16); padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: #34d399; }
+    h1 { margin: 10px 0 4px; font-size: 24px; font-weight: 800; }
+    .sub { margin: 0; font-size: 14px; color: #d1fae5; }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 14px; }
+    button { border: 0; border-radius: 12px; padding: 10px 14px; font-weight: 700; cursor: pointer; font-size: 14px; font-family: inherit; }
+    .btn-gold { background: #c9972c; color: #fff; }
+    .btn-white { background: #fff; color: #064e3b; }
+    main { max-width: 760px; margin: 0 auto; padding: 14px; }
+    .panel { background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 12px; margin-bottom: 12px; }
+    .search-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    input[type="text"] { flex: 1; min-width: 190px; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 12px; font-size: 15px; outline: none; }
+    input[type="text"]:focus { border-color: #059669; }
+    .filters { display: flex; gap: 4px; background: #f3f4f6; padding: 4px; border-radius: 12px; }
+    .filters button.active { background: #065f46; color: #fff; }
+    .filters button { background: transparent; color: #374151; padding: 8px 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; margin-bottom: 16px; }
+    .card { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 11px 12px; }
+    .card.read { background: #ecfdf5; border: 2px solid #059669; }
+    .card-main { display: flex; align-items: center; gap: 10px; flex: 1; cursor: pointer; min-width: 0; }
+    .num { width: 38px; height: 38px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px; background: #f3f4f6; color: #1f2937; flex-shrink: 0; }
+    .card.read .num { background: #047857; color: #fff; }
+    .juz-label { font-size: 11px; color: #6b7280; font-weight: 700; }
+    .card.read .juz-label { color: #065f46; }
+    .name { font-size: 17px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .card-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .read-btn { padding: 8px 12px; border-radius: 10px; font-size: 13px; font-weight: 700; border: 1px solid #059669; background: #fff; color: #065f46; }
+    .read-btn.done { background: #047857; color: #fff; border-color: #047857; }
+    .edit-btn { background: #fff; border: 1px solid #d1d5db; color: #374151; padding: 8px 10px; border-radius: 10px; font-size: 13px; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; margin-bottom: 10px; }
+    .stat { border-radius: 12px; padding: 10px 6px; }
+    .stat.ok { background: #ecfdf5; color: #065f46; }
+    .stat.rem { background: #fffbeb; color: #b45309; }
+    .stat.tot { background: #f9fafb; color: #1f2937; }
+    .stat strong { display: block; font-size: 20px; }
+    .bar-bg { height: 10px; background: #e5e7eb; border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; background: #065f46; width: 7%; transition: width .25s ease; }
+    .modal { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
+    .modal.open { display: flex; }
+    .modal-box { background: #fff; border-radius: 16px; max-width: 380px; width: 100%; padding: 18px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge"><span class="dot" id="dot"></span><span id="statusText">Canlı Bağlı</span></div>
+    <h1>Dalaman Medresesi Hatim Takibi</h1>
+    <p class="sub" id="subtitle">2. Hatim • Hedef: 25.12.2026 Cuma</p>
+    <div class="actions">
+      <button class="btn-gold" onclick="openSwap()">⇄ Cüz Değiştir (Takas)</button>
+      <button class="btn-white" onclick="shareWA()">💬 WhatsApp'ta Paylaş</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="panel">
+      <div class="search-row">
+        <input id="search" type="text" placeholder="İsim veya cüz no ara..." oninput="renderList()" />
+        <div class="filters">
+          <button id="f-all" class="active" onclick="setFilter('all')">Tümü</button>
+          <button id="f-unread" onclick="setFilter('unread')">Kalan</button>
+          <button id="f-read" onclick="setFilter('read')">Okunan</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="list" class="grid"></div>
+
+    <section class="panel">
+      <div class="stats">
+        <div class="stat ok"><small>Okunan Cüz</small><strong id="readCount">2</strong></div>
+        <div class="stat rem"><small>Kalan Cüz</small><strong id="unreadCount">28</strong></div>
+        <div class="stat tot"><small>Toplam</small><strong>30</strong></div>
+      </div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:700;margin-bottom:4px">
+        <span>Hatim İlerlemesi</span><span id="pct">%7</span>
+      </div>
+      <div class="bar-bg"><div id="bar" class="bar-fill"></div></div>
+    </section>
+
+    <section class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <div><strong>Haftalık Hatim Sıfırlama</strong><div style="font-size:12px;color:#6b7280">Geçmişe kaydedip yeni Cuma'ya geçer.</div></div>
+      <button style="background:#065f46;color:#fff" onclick="resetHatim()">Yeni Hatme Geç</button>
+    </section>
+  </main>
+
+  <div id="editModal" class="modal">
+    <div class="modal-box">
+      <h3 id="editTitle" style="margin:0 0 10px">İsim Düzenle</h3>
+      <input id="editInput" type="text" style="width:100%;margin-bottom:12px" />
+      <div style="display:flex;gap:8px;justify-content:flex-end">
+        <button onclick="closeEdit()">İptal</button>
+        <button style="background:#065f46;color:#fff" onclick="saveEdit()">Kaydet</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="swapModal" class="modal">
+    <div class="modal-box">
+      <h3 style="margin:0 0 10px">Cüz Değiştir (Takas)</h3>
+      <select id="swapA" style="width:100%;padding:8px;margin-bottom:8px;border-radius:10px;border:1px solid #d1d5db"></select>
+      <select id="swapB" style="width:100%;padding:8px;margin-bottom:12px;border-radius:10px;border:1px solid #d1d5db"></select>
+      <div style="display:flex;gap:8px;justify-content:flex-end">
+        <button onclick="closeSwap()">İptal</button>
+        <button class="btn-gold" onclick="doSwap()">Takas Yap</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const FB_URL = "https://dalaman-hatim-default-rtdb.europe-west1.firebasedatabase.app";
+    const KEY = "dalaman_hatim_v5";
+    const DEFAULT_STATE = {
+      hatimNumber: 2, targetDate: "25.12.2026",
+      juzler: [
+        {no:1,name:"Ahmet Abi",read:false},{no:2,name:"Ahmet Abi",read:false},{no:3,name:"Ahmet Abi",read:false},{no:4,name:"Ahmet Abi",read:false},
+        {no:5,name:"Mustafa P.",read:true},{no:6,name:"Said Nur",read:false},{no:7,name:"Ertan",read:false},{no:8,name:"Bekir",read:false},
+        {no:9,name:"Ali",read:false},{no:10,name:"Hakan",read:false},{no:11,name:"Hakan",read:false},{no:12,name:"AhmetEmre",read:false},
+        {no:13,name:"Oktay",read:false},{no:14,name:"Abdülmecit",read:false},{no:15,name:"Abdülmecit",read:false},{no:16,name:"M. Bayğın",read:false},
+        {no:17,name:"G. Tongün",read:false},{no:18,name:"Hakan",read:false},{no:19,name:"Hakan",read:false},{no:20,name:"Bünyamin",read:false},
+        {no:21,name:"Ersin",read:true},{no:22,name:"Raşit",read:false},{no:23,name:"M. Yılmaz",read:false},{no:24,name:"İlyas",read:false},
+        {no:25,name:"Hakan",read:false},{no:26,name:"Hakan",read:false},{no:27,name:"Harun",read:false},{no:28,name:"YunusEmre",read:false},
+        {no:29,name:"YunusEmre",read:false},{no:30,name:"Fatih",read:false}
+      ]
+    };
+
+    let state = (() => {
+      try { return JSON.parse(localStorage.getItem(KEY)) || JSON.parse(JSON.stringify(DEFAULT_STATE)); }
+      catch { return JSON.parse(JSON.stringify(DEFAULT_STATE)); }
+    })();
+    let filter = "all", editNo = null;
+    const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+
+    function saveLocal() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} }
+
+    async function pushFB() {
+      saveLocal();
+      try {
+        const r = await fetch(FB_URL + "/hatimData.json", {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(state)
+        });
+        if (r.ok) setStatus(true, "Canlı Kaydedildi");
+      } catch {
+        setStatus(false, "Yerelde tutuldu");
+      }
+    }
+
+    async function pullFB() {
+      try {
+        const ctrl = new AbortController();
+        const t = setTimeout(() => ctrl.abort(), 4500);
+        const r = await fetch(FB_URL + "/hatimData.json?t=" + Date.now(), { signal: ctrl.signal });
+        clearTimeout(t);
+        if (!r.ok) return;
+        const d = await r.json();
+        if (d && Array.isArray(d.juzler) && d.juzler.length === 30) {
+          state = d;
+          saveLocal();
+          render();
+          setStatus(true, "Canlı Bağlı");
+        } else {
+          await pushFB();
+        }
+      } catch {
+        setStatus(false, "Bağlantı zayıf");
+      }
+    }
+
+    function setStatus(ok, msg) {
+      document.getElementById("dot").style.background = ok ? "#34d399" : "#fbbf24";
+      document.getElementById("statusText").textContent = msg;
+    }
+
+    function toggle(no) {
+      const j = state.juzler.find(x => x.no === no);
+      if (!j) return;
+      j.read = !j.read;
+      render();
+      pushFB();
+    }
+
+    function setFilter(f) {
+      filter = f;
+      ["all", "unread", "read"].forEach(k => document.getElementById("f-" + k).classList.toggle("active", k === f));
+      renderList();
+    }
+
+    function renderList() {
+      const q = (document.getElementById("search").value || "").trim().toLowerCase();
+      const box = document.getElementById("list");
+      const items = state.juzler.filter(j =>
+        (filter !== "read" || j.read) &&
+        (filter !== "unread" || !j.read) &&
+        (!q || String(j.no).includes(q) || j.name.toLowerCase().includes(q))
+      );
+      box.innerHTML = items.map(j => `
+        <div class="card ${j.read ? "read" : ""}">
+          <div class="card-main" onclick="toggle(${j.no})">
+            <div class="num">${j.read ? "✓" : j.no}</div>
+            <div style="min-width:0">
+              <div class="juz-label">${j.no}. Cüz</div>
+              <div class="name">${esc(j.name)}</div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="read-btn ${j.read ? "done" : ""}" onclick="toggle(${j.no})">${j.read ? "Okundu ✓" : "Okudum"}</button>
+            <button class="edit-btn" onclick="openEdit(${j.no})" title="İsmi Düzenle">✎</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function render() {
+      renderList();
+      const ok = state.juzler.filter(j => j.read).length;
+      const rem = 30 - ok;
+      const pct = Math.round(ok / 30 * 100);
+      document.getElementById("readCount").textContent = ok;
+      document.getElementById("unreadCount").textContent = rem;
+      document.getElementById("pct").textContent = "%" + pct;
+      document.getElementById("bar").style.width = pct + "%";
+      document.getElementById("subtitle").textContent = `${state.hatimNumber}. Hatim • Hedef: ${state.targetDate} Cuma`;
+    }
+
+    function openEdit(no) {
+      editNo = no;
+      const j = state.juzler.find(x => x.no === no);
+      document.getElementById("editTitle").textContent = no + ". Cüz Düzenle";
+      document.getElementById("editInput").value = j.name;
+      document.getElementById("editModal").classList.add("open");
+    }
+    function closeEdit() { document.getElementById("editModal").classList.remove("open"); }
+    function saveEdit() {
+      const v = document.getElementById("editInput").value.trim();
+      if (!v) return;
+      const j = state.juzler.find(x => x.no === editNo);
+      if (j) { j.name = v; render(); pushFB(); }
+      closeEdit();
+    }
+
+    function openSwap() {
+      const opts = state.juzler.map(j => `<option value="${j.no}">${j.no}. Cüz — ${esc(j.name)}</option>`).join("");
+      document.getElementById("swapA").innerHTML = opts;
+      document.getElementById("swapB").innerHTML = opts;
+      document.getElementById("swapB").value = "2";
+      document.getElementById("swapModal").classList.add("open");
+    }
+    function closeSwap() { document.getElementById("swapModal").classList.remove("open"); }
+    function doSwap() {
+      const a = +document.getElementById("swapA").value;
+      const b = +document.getElementById("swapB").value;
+      if (a === b) return;
+      const ja = state.juzler.find(x => x.no === a);
+      const jb = state.juzler.find(x => x.no === b);
+      const t = ja.name; ja.name = jb.name; jb.name = t;
+      render(); pushFB(); closeSwap();
+    }
+
+    function resetHatim() {
+      if (!confirm("Yeni hatme geçilsin mi?")) return;
+      state.hatimNumber += 1;
+      state.juzler.forEach(j => j.read = false);
+      render(); pushFB();
+    }
+
+    function shareWA() {
+      const ok = state.juzler.filter(j => j.read).length;
+      const txt = `*Dalaman Medresesi Hatim Takibi*\n${state.hatimNumber}. Hatim (${ok}/30)\n` +
+        state.juzler.map(j => `${j.no}. ${j.name} ${j.read ? "✅" : "⬜"}`).join("\n");
+      navigator.clipboard?.writeText(txt).catch(() => {});
+      window.open("https://wa.me/?text=" + encodeURIComponent(txt), "_blank");
+    }
+
+    render();
+    pullFB();
+    setInterval(pullFB, 8000);
+  </script>
+</body>
+</html>
